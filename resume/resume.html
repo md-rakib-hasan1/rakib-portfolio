@@ -1,262 +1,331 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8" />
-<title>Rakib Hasan — Resume</title>
-<style>
-  @page {
-    size: A4;
-    margin: 12mm 15mm;
-  }
+  <meta charset="UTF-8" />
+  <title>Rakib Hasan — Resume</title>
 
-  * {
-    box-sizing: border-box;
-  }
+  <style>
+    @page {
+      size: A4;
+      margin: 12mm 15mm;
+    }
 
-  body {
-    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
-    color: #1a202c;
-    font-size: 10pt;
-    line-height: 1.45;
-    margin: 0;
-  }
+    * {
+      box-sizing: border-box;
+    }
 
-  /* ---------- Header ---------- */
+    /* ---------- Page Layout ---------- */
 
-  header {
-    text-align: center;
-    border-bottom: 2.5px solid #7B58EE;
-    padding-bottom: 9px;
-    margin-bottom: 12px;
-  }
+    body {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 24px auto;
+      padding: 12mm 15mm;
+      background: #ffffff;
+      box-shadow: 0 2px 18px rgba(0, 0, 0, 0.12);
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      color: #1a202c;
+      font-size: 10pt;
+      line-height: 1.45;
+    }
 
-  h1 {
-    font-size: 24pt;
-    letter-spacing: 2px;
-    margin: 0;
-    color: #0A0D18;
-    font-weight: 800;
-  }
+    /* ---------- Header ---------- */
 
-  .headline {
-    font-size: 11pt;
-    color: #7B58EE;
-    font-weight: 700;
-    margin: 3px 0 6px;
-    letter-spacing: 0.3px;
-  }
+    header {
+      text-align: center;
+      border-bottom: 2.5px solid #7B58EE;
+      padding-bottom: 9px;
+      margin-bottom: 12px;
+    }
 
-  .contact-line {
-    font-size: 9pt;
-    color: #4A5568;
-  }
+    h1 {
+      font-size: 24pt;
+      letter-spacing: 2px;
+      margin: 0;
+      color: #0A0D18;
+      font-weight: 800;
+    }
 
-  .contact-line a {
-    color: #553C9A;
-    font-weight: 600;
-    text-decoration: none;
-  }
+    .headline {
+      font-size: 11pt;
+      color: #7B58EE;
+      font-weight: 700;
+      margin: 3px 0 6px;
+      letter-spacing: 0.3px;
+    }
 
-  .contact-line .sep {
-    color: #CBD5E0;
-    padding: 0 5px;
-  }
+    .contact-line {
+      font-size: 9pt;
+      color: #4A5568;
+    }
 
-  /* ---------- Sections ---------- */
+    .contact-line a {
+      color: #553C9A;
+      font-weight: 600;
+      text-decoration: none;
+    }
 
-  h2 {
-    font-size: 11pt;
-    text-transform: uppercase;
-    letter-spacing: 1.4px;
-    color: #0A0D18;
-    border-bottom: 1.5px solid #E2E8F0;
-    padding-bottom: 2px;
-    margin: 11px 0 6px;
-    font-weight: 700;
-  }
+    .contact-line .sep {
+      color: #CBD5E0;
+      padding: 0 5px;
+    }
 
-  h3 {
-    font-size: 10.2pt;
-    margin: 6px 0 1px;
-    color: #0A0D18;
-    font-weight: 700;
-  }
+    /* ---------- Sections ---------- */
 
-  .role-line {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 12px;
-  }
+    h2 {
+      font-size: 11pt;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: #0A0D18;
+      border-bottom: 1.5px solid #E2E8F0;
+      padding-bottom: 2px;
+      margin: 11px 0 6px;
+      font-weight: 700;
+    }
 
-  .role-line .meta {
-    font-size: 9pt;
-    color: #718096;
-    font-style: italic;
-    white-space: nowrap;
-  }
+    h3 {
+      font-size: 10.2pt;
+      margin: 6px 0 1px;
+      color: #0A0D18;
+      font-weight: 700;
+    }
 
-  .subline {
-    font-size: 9.2pt;
-    color: #4A5568;
-    margin: 0 0 2px;
-  }
+    .role-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
 
-  p.summary {
-    margin: 0;
-    text-align: justify;
-    line-height: 1.45;
-  }
+    .role-line h3 {
+      flex: 1;
+      min-width: 0;
+    }
 
-  ul {
-    margin: 2px 0 5px;
-    padding-left: 16px;
-  }
+    .role-line .meta {
+      font-size: 8.5pt;
+      color: #718096;
+      font-style: italic;
+      white-space: normal;
+      text-align: right;
+      max-width: 55%;
+      overflow-wrap: anywhere;
+    }
 
-  li {
-    margin-bottom: 2px;
-  }
+    .subline {
+      font-size: 9.2pt;
+      color: #4A5568;
+      margin: 0 0 2px;
+    }
 
-  .links {
-    font-size: 9pt;
-    color: #553C9A;
-    margin-top: 1px;
-  }
+    p.summary {
+      margin: 0;
+      text-align: justify;
+      line-height: 1.45;
+    }
 
-  .links a {
-    color: #553C9A;
-    text-decoration: none;
-    font-weight: 600;
-  }
+    ul {
+      margin: 2px 0 5px;
+      padding-left: 16px;
+    }
 
-  /* Skills Table */
+    li {
+      margin-bottom: 2px;
+    }
 
-  .skill-row {
-    display: flex;
-    gap: 8px;
-    margin-bottom: 3px;
-    font-size: 9.3pt;
-  }
+    .links {
+      font-size: 9pt;
+      color: #553C9A;
+      margin-top: 1px;
+      overflow-wrap: anywhere;
+    }
 
-  .skill-row .label {
-    font-weight: 700;
-    color: #0A0D18;
-    min-width: 135px;
-  }
+    .links a {
+      color: #553C9A;
+      text-decoration: none;
+      font-weight: 600;
+    }
 
-  .skill-row .items {
-    color: #2D3748;
-  }
-</style>
+    /* ---------- Skills ---------- */
+
+    .skill-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 3px;
+      font-size: 9.3pt;
+    }
+
+    .skill-row .label {
+      font-weight: 700;
+      color: #0A0D18;
+      min-width: 135px;
+    }
+
+    .skill-row .items {
+      color: #2D3748;
+    }
+
+    /* ---------- Print Layout ---------- */
+
+    @media print {
+      body {
+        width: auto;
+        min-height: 0;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+        background: #ffffff;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .role-line,
+      h2,
+      .skill-row {
+        break-inside: avoid;
+      }
+    }
+  </style>
+
 </head>
+
 <body>
 
-<header>
-  <h1>RAKIB HASAN</h1>
-  <p class="headline">Frontend Developer | Learning Backend — CSE Student</p>
-  <p class="contact-line">
-    Dhaka, Bangladesh<span class="sep">|</span><a href="tel:+8801753569884">01753569884</a><span class="sep">|</span><a href="mailto:rakibhasan98840@gmail.com">rakibhasan98840@gmail.com</a><span class="sep">|</span><a href="https://wa.me/8801753569884">WhatsApp</a><br />
-    <a href="https://github.com/md-rakib-hasan1">github.com/md-rakib-hasan1</a><span class="sep">|</span><a href="https://linkedin.com/in/md-rakib-hasan1">linkedin.com/in/md-rakib-hasan1</a><span class="sep">|</span><a href="https://rakib-portfolio-peach.vercel.app/">Portfolio Live</a>
-  </p>
-</header>
+  <header>
+    <h1>MD. RAKIB HASAN</h1>
+    <p class="headline">Full Stack Developer (MERN) | CSE Student</p>
+    <p class="contact-line">
+      Dhaka, Bangladesh<span class="sep">|</span><a href="tel:+8801753569884">+8801753569884</a><span
+        class="sep">|</span><a href="mailto:rakibhasan98840@gmail.com">rakibhasan98840@gmail.com</a><span
+        class="sep">|</span><a href="https://wa.me/8801753569884">WhatsApp</a><br />
 
-<section>
-  <h2>Professional Summary</h2>
-  <p class="summary">
-    Computer Science & Engineering student at Dhaka International University (5th semester) with a focus on modern web development. Completed the frontend engineering learning path through Programming Hero and actively expanding into backend technologies (Node.js, Express, MongoDB). Passionate about turning complex ideas into clean, accessible, and responsive user experiences while upholding high code quality standards.
-  </p>
-</section>
 
-<section>
-  <h2>Technical Skills</h2>
-  <div class="skill-row">
-    <span class="label">Frontend:</span>
-    <span class="items">HTML5, CSS3, JavaScript (ES6+), TypeScript, React 19, Next.js (App Router), Tailwind CSS v4, shadcn/ui, DaisyUI</span>
-  </div>
-  <div class="skill-row">
-    <span class="label">Backend (Learning):</span>
-    <span class="items">Node.js, Express.js, MongoDB, RESTful APIs, Better Auth, Session Management</span>
-  </div>
-  <div class="skill-row">
-    <span class="label">Foundations &amp; OOP:</span>
-    <span class="items">C Programming, Java, Python, Object-Oriented Programming (OOP), Data Structures &amp; Algorithms</span>
-  </div>
-  <div class="skill-row">
-    <span class="label">Tools &amp; Workflow:</span>
-    <span class="items">Git, GitHub, VS Code, Vercel, Turbopack, npm</span>
-  </div>
-</section>
+      <a href="https://github.com/md-rakib-hasan1" target="_blank">GitHub</a>
+      <span class="sep">|</span>
+      <a href="https://linkedin.com/in/md-rakib-hasan1" target="_blank">LinkedIn</a>
+      <span class="sep">|</span>
+      <a href="https://rakib-portfolio-peach.vercel.app/">Portfolio Live</a>
+    </p>
+  </header>
 
-<section>
-  <h2>Featured Projects</h2>
+  <section>
+    <h2>Professional Summary</h2>
+    <p class="summary">
+      Computer Science & Engineering student at Dhaka International University with hands-on experience in building
+      full-stack web applications. Skilled in JavaScript, React.js, Next.js, Node.js, Express.js, and MongoDB.
+      Experienced in developing responsive user interfaces, REST APIs, authentication systems, and database-driven
+      applications. Passionate about building practical web solutions and continuously improving software development
+      skills.
+    </p>
+  </section>
 
-  <div class="role-line">
-    <h3>Bazar Dor — Bengali Grocery Price Intelligence Platform</h3>
-    <span class="meta">Next.js (App Router), TypeScript, Tailwind CSS, Better Auth</span>
-  </div>
-  <ul>
-    <li>Engineered a bilingual grocery intelligence web application tracking essential commodities across Dhaka wet markets.</li>
-    <li>Developed real-time animated price ticker marquee with directional percentage gainers/decliners using Bengali numerals.</li>
-    <li>Integrated 8 categorized item directories (Rice, Lentils, Oil, Vegetables, Fish, Meat, Dairy, Spices) with responsive filtering.</li>
-  </ul>
-  <p class="links">
-    Live: <a href="https://bazar-dor-phi-ebon.vercel.app/">bazar-dor-phi-ebon.vercel.app</a>
-    &nbsp;&nbsp;|&nbsp;&nbsp;
-    GitHub: <a href="https://github.com/md-rakib-hasan1/Bazar-Dor">github.com/md-rakib-hasan1/Bazar-Dor</a>
-  </p>
+  <section>
+    <h2>Technical Skills</h2>
+    <div class="skill-row">
+      <span class="label">Frontend:</span>
+      <span class="items">HTML5, CSS3, JavaScript (ES6+), TypeScript, React 19, Next.js (App Router), Tailwind CSS v4,
+        shadcn/ui, DaisyUI</span>
+    </div>
+    <div class="skill-row">
+      <span class="label">Backend Development:</span>
+      <span class="items">Node.js, Express.js, MongoDB, RESTful APIs, Better Auth, Session Management</span>
+    </div>
+    <div class="skill-row">
+      <span class="label">Foundations &amp; OOP:</span>
+      <span class="items">C Programming, Java, Python, Object-Oriented Programming (OOP), Data Structures &amp;
+        Algorithms</span>
+    </div>
+    <div class="skill-row">
+      <span class="label">Tools &amp; Workflow:</span>
+      <span class="items">Git, GitHub, VS Code, Vercel, Turbopack, npm</span>
+    </div>
+  </section>
 
-  <div class="role-line">
-    <h3>FitLog — Workout Library &amp; Routine Planner</h3>
-    <span class="meta">Next.js, TypeScript, Tailwind CSS, Fitness REST API</span>
-  </div>
-  <ul>
-    <li>Built a high-contrast athletic workout companion featuring 12+ foundational exercises across all major muscle groups.</li>
-    <li>Engineered interactive 'My Plan' builder with real-time selection state sync and header counter badges.</li>
-    <li>Provided structured exercise metrics including duration (minutes), expected calorie burn (kcal), and user ratings.</li>
-  </ul>
-  <p class="links">
-    Live: <a href="https://fit-log-delta-snowy.vercel.app/">fit-log-delta-snowy.vercel.app</a>
-    &nbsp;&nbsp;|&nbsp;&nbsp;
-    GitHub: <a href="https://github.com/md-rakib-hasan1/fit-log">github.com/md-rakib-hasan1/fit-log</a>
-  </p>
 
-  <div class="role-line">
-    <h3>Dev Stack Builder — Interactive Technology Stack Configurator</h3>
-    <span class="meta">React, TypeScript, Vite, Tailwind CSS, DaisyUI</span>
-  </div>
-  <ul>
-    <li>Designed an interactive technology sandbox allowing developers to explore, toggle, and configure full-stack toolings.</li>
-    <li>Implemented dynamic category counters, instant add/remove mechanics, and normalized state handling with zero latency.</li>
-  </ul>
-  <p class="links">
-    Live: <a href="https://dev-stack-builder-rose.vercel.app/">dev-stack-builder-rose.vercel.app</a>
-    &nbsp;&nbsp;|&nbsp;&nbsp;
-    GitHub: <a href="https://github.com/md-rakib-hasan1/dev-stack-builder">github.com/md-rakib-hasan1/dev-stack-builder</a>
-  </p>
-</section>
+  <section>
+    <h2>Featured Projects</h2>
 
-<section>
-  <h2>Education</h2>
+    <div class="role-line">
+      <h3>PizzaHub — Pizza Ordering &amp; Delivery Platform</h3>
+      <span class="meta">Next.js, TypeScript, Tailwind CSS, shadcn/ui, Node.js, Express.js, MongoDB, Better Auth,
+        Stripe</span>
+    </div>
+    <ul>
+      <li>Developed a full-stack pizza ordering platform with separate customer, vendor, and admin roles.</li>
+      <li>Implemented authentication, role-based access control, menu management, and customer order workflows.</li>
+      <li>Integrated Stripe subscriptions for premium vendor features and MongoDB for application data management.</li>
+    </ul>
+    <p class="links">
+      Live: <a href="https://pizzahub-client-blue.vercel.app/" target="_blank">PizzaHub</a>
+      &nbsp;&nbsp;|&nbsp;&nbsp;
+      GitHub:
+      <a href="https://github.com/md-rakib-hasan1/pizzahub-client" target="_blank">Client</a>
+      &nbsp;|&nbsp;
+      <a href="https://github.com/md-rakib-hasan1/pizzahub-server" target="_blank">Server</a>
+    </p>
 
-  <div class="role-line">
-    <h3>Dhaka International University</h3>
-    <span class="meta">August 2024 – Present</span>
-  </div>
-  <p class="subline"><strong>B.Sc. in Computer Science and Engineering (CSE)</strong> — Satarkul, Badda, Dhaka</p>
-  <p class="subline">Status: 5th Semester · Expected Graduation: May 2028</p>
+    <div class="role-line">
+      <h3>Kindora — Social Development Events Platform</h3>
+      <span class="meta">Next.js, TypeScript, Tailwind CSS, Node.js, Express.js, MongoDB</span>
+    </div>
+    <ul>
+      <li>Built a full-stack platform for discovering, creating, joining, and managing community service events.</li>
+      <li>Developed event management workflows to help users participate in social development activities.</li>
+      <li>Connected the frontend with backend APIs and MongoDB to manage event-related data.</li>
+    </ul>
 
-  <div class="role-line">
-    <h3>Shaheed A.H.M. Kamaruzzaman Govt. Degree College</h3>
-    <span class="meta">August 2020 – December 2022</span>
-  </div>
-  <p class="subline"><strong>Higher Secondary Certificate (HSC)</strong>, Science — Rajshahi Board, Rajshahi | <strong>GPA: 5.00 / 5.00</strong></p>
+    <p class="links">
+      Live: <a href="https://kindora-client-seven.vercel.app/" target="_blank">Kindora</a>
+      &nbsp;&nbsp;|&nbsp;&nbsp;
+      GitHub:
+      <a href="https://github.com/md-rakib-hasan1/kindora-client" target="_blank">Client</a>
+      &nbsp;|&nbsp;
+      <a href="https://github.com/md-rakib-hasan1/kindora-server" target="_blank">Server</a>
+    </p>
 
-  <div class="role-line">
-    <h3>Gotegari Shahid Mamun Govt. High School and College</h3>
-    <span class="meta">January 2015 – March 2020</span>
-  </div>
-  <p class="subline"><strong>Secondary School Certificate (SSC)</strong>, Science — Rajshahi Board, Manda, Naogaon | <strong>GPA: 5.00 / 5.00</strong></p>
-</section>
+  </section>
+
+
+  <section>
+    <h2>Education</h2>
+
+    <div class="role-line">
+      <h3>Dhaka International University</h3>
+      <span class="meta">August 2024 – Present</span>
+    </div>
+    <p class="subline"><strong>B.Sc. in Computer Science and Engineering (CSE)</strong> — Satarkul, Badda, Dhaka</p>
+    <p class="subline">Status: 6th Semester · Expected Graduation: May 2028</p>
+    <div class="role-line">
+      <h3>Shaheed A.H.M. Kamaruzzaman Govt. Degree College</h3>
+      <span class="meta">August 2020 – December 2022</span>
+    </div>
+    <p class="subline"><strong>Higher Secondary Certificate (HSC)</strong>, Science — Rajshahi Board, Rajshahi |
+      <strong>GPA: 5.00 / 5.00</strong>
+    </p>
+
+    <div class="role-line">
+      <h3>Gotegari Shahid Mamun Govt. High School and College</h3>
+      <span class="meta">January 2015 – March 2020</span>
+    </div>
+    <p class="subline"><strong>Secondary School Certificate (SSC)</strong>, Science — Rajshahi Board, Manda, Naogaon |
+      <strong>GPA: 5.00 / 5.00</strong>
+    </p>
+  </section>
+
+
+  <section>
+    <h2>Languages</h2>
+    <div class="skill-row">
+      <span class="label">Languages:</span>
+      <span class="items">Bangla (Native), English (Basic), Hindi (Basic)</span>
+    </div>
+  </section>
+
 
 </body>
+
 </html>

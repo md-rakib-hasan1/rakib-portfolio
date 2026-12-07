@@ -35,7 +35,7 @@ const Footer = () => {
                 Rakib Hasan
               </span>
               <span className="mt-0.5 block text-xs text-[#A3A9BA]">
-                Frontend Developer · Learning Backend
+                Full Stack Developer · MERN Stack
               </span>
             </div>
           </Link>

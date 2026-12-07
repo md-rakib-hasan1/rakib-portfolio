@@ -103,7 +103,7 @@ const Navbar = () => {
               Rakib Hasan
             </span>
             <span className="text-xs text-[#A3A9BA]">
-              Frontend Developer · Learning Backend
+              Full Stack Developer · MERN Stack
             </span>
           </span>
         </Link>

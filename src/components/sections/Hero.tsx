@@ -37,7 +37,7 @@ const Hero = () => {
             </span>
 
             <span className="text-xs font-semibold tracking-wider text-[#D5DBE8] uppercase">
-              CSE Student · Web Developer in Progress
+              CSE Student · Full Stack Developer
             </span>
 
             <Sparkles size={14} className="text-[#9B7BFF]" />
@@ -57,16 +57,17 @@ const Hero = () => {
           <div className="mt-4 inline-flex items-center gap-2 rounded-lg bg-white/[0.04] px-3.5 py-1.5 border border-white/[0.08]">
             <Layers size={16} className="text-[#55D6FF]" />
             <span className="text-base font-medium text-[#F4F5FA] sm:text-lg">
-              Frontend Developer | Learning Backend
+              Full Stack Developer | MERN Stack
             </span>
           </div>
 
           {/* Supporting Text */}
           <p className="mt-6 max-w-xl text-sm leading-7 text-[#A3A9BA] sm:text-base sm:leading-8">
             I&apos;m a Computer Science and Engineering student passionate about
-            building useful, responsive web applications. I enjoy turning ideas
-            into clean user interfaces and continuously expanding my skills
-            toward full-stack development.
+            building modern, scalable, and user-friendly web applications. I work
+            with React, Next.js, Node.js, Express.js, and MongoDB to develop
+            full-stack solutions, from intuitive user interfaces to robust backend
+            systems.
           </p>
 
           {/* CTA Buttons */}
@@ -148,7 +149,7 @@ const Hero = () => {
               <div className="relative size-full overflow-hidden rounded-2xl border border-white/10 bg-[#111522]">
                 <Image
                   src="/assets/Professional%20Tech%20Workspace%20Portrait.png"
-                  alt="Rakib Hasan — Frontend Developer"
+                  alt="Rakib Hasan — Full Stack Developer (MERN)"
                   fill
                   sizes="(max-width: 640px) 300px, 360px"
                   className="object-cover object-[center_25%] transition-transform duration-500 hover:scale-[1.02]"
@@ -167,10 +168,10 @@ const Hero = () => {
                 <span className="size-2 rounded-full bg-[#9B7BFF] animate-pulse" />
                 <div>
                   <p className="text-[10px] font-semibold tracking-wider text-[#A3A9BA] uppercase">
-                    Learning Path
+                    Tech Stack
                   </p>
                   <p className="text-xs font-semibold text-[#F4F5FA]">
-                    Node.js & MongoDB
+                    MERN Stack
                   </p>
                 </div>
               </div>
@@ -187,7 +188,7 @@ const Hero = () => {
                     Crafting UI
                   </p>
                   <p className="text-xs font-semibold text-[#F4F5FA]">
-                    React · Next.js · TS
+                    React · Next.js · Node.js
                   </p>
                 </div>
               </div>

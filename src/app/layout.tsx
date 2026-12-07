@@ -10,23 +10,32 @@ const inter = Inter({
 
 const siteUrl = "https://rakib-portfolio-peach.vercel.app";
 
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Rakib Hasan | Frontend Developer Portfolio",
+    default: "Rakib Hasan | Full Stack Developer (MERN)",
     template: "%s | Rakib Hasan",
   },
   description:
-    "Personal portfolio of Rakib Hasan — Computer Science student and Frontend Developer building responsive, accessible web applications with React, Next.js, TypeScript, and modern web tools.",
+    "Personal portfolio of Rakib Hasan — Full Stack Developer and CSE student building modern web applications using React, Next.js, Node.js, Express.js, and MongoDB.",
   applicationName: "Rakib Hasan Portfolio",
   keywords: [
     "Rakib Hasan",
+    "Full Stack Developer",
+    "MERN Stack Developer",
+    "MERN Stack",
     "Frontend Developer",
-    "Web Developer",
+    "Backend Developer",
+    "Web Developer Bangladesh",
     "Next.js Developer",
     "React Developer",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
     "TypeScript",
     "Tailwind CSS",
+    "REST API Development",
     "Bazar Dor",
     "FitLog",
     "Dev Stack Builder",
@@ -39,9 +48,9 @@ export const metadata: Metadata = {
     canonical: siteUrl,
   },
   openGraph: {
-    title: "Rakib Hasan | Frontend Developer Portfolio",
+    title: "Rakib Hasan | Full Stack Developer (MERN)",
     description:
-      "Explore projects, technical skills, and learning journey of Rakib Hasan — CSE student and Frontend Developer.",
+      "Explore the projects, technical skills, and portfolio of Rakib Hasan — Full Stack Developer specializing in modern web technologies.",
     url: siteUrl,
     type: "website",
     siteName: "Rakib Hasan Portfolio",
@@ -51,15 +60,15 @@ export const metadata: Metadata = {
         url: "/assets/Professional%20Tech%20Workspace%20Portrait.png",
         width: 1200,
         height: 630,
-        alt: "Rakib Hasan — Frontend Developer",
+        alt: "Rakib Hasan — Full Stack Developer (MERN)",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rakib Hasan | Frontend Developer Portfolio",
+    title: "Rakib Hasan | Full Stack Developer (MERN)",
     description:
-      "Explore projects, technical skills, and learning journey of Rakib Hasan.",
+      "Explore the projects, technical skills, and portfolio of Rakib Hasan.",
     images: ["/assets/Professional%20Tech%20Workspace%20Portrait.png"],
   },
   robots: {
@@ -74,6 +83,7 @@ export const metadata: Metadata = {
     },
   },
 };
+
 
 const RootLayout = ({
   children,
