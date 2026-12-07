@@ -137,7 +137,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                 {project.category}
               </span>
               <span className="rounded-md bg-white/[0.04] px-3 py-1 text-xs font-medium text-[#A3A9BA] border border-white/[0.08]">
-                Project {project.number} of 03
+                Project {project.number} of {projects.length}
               </span>
             </div>
 
@@ -169,7 +169,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                 className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-[rgba(163,169,186,0.2)] bg-white/[0.04] px-5 py-2.5 text-sm font-medium text-[#F4F5FA] transition-all hover:border-white/40 hover:bg-white/10"
               >
                 <FaGithub size={16} />
-                <span>Client Repository</span>
+                <span>GitHub Repository</span>
               </a>
             </div>
           </div>
