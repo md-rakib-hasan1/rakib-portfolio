@@ -53,31 +53,29 @@ const Projects = () => {
                 key={project.slug}
                 className="glass-card group flex flex-col overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-[#9B7BFF]/40"
               >
+
                 {/* Visual Preview */}
-                <div className="relative aspect-[16/10] overflow-hidden border-b border-white/[0.08] bg-[#111522]">
+                <div className="relative aspect-video overflow-hidden border-b border-white/[0.08] bg-[#111522]">
                   <Image
                     src={project.image}
                     alt={`${project.title} screenshot`}
                     fill
                     sizes="(max-width: 1024px) 100vw, 33vw"
-                    className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
-                  />
-                  <div
-                    aria-hidden="true"
-                    className="absolute inset-0 bg-gradient-to-t from-[#090B12]/80 via-transparent to-black/25 pointer-events-none"
+                    className="object-contain transition-transform duration-500 group-hover:scale-[1.02]"
                   />
 
                   {/* Project Tag & Number */}
                   <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between">
-                    <span className="rounded-md bg-black/60 px-2.5 py-1 text-[11px] font-semibold tracking-wider text-[#D5DBE8] backdrop-blur-md border border-white/10 uppercase">
+                    <span className="rounded-md border border-white/10 bg-black/60 px-2.5 py-1 text-[11px] font-semibold tracking-wider text-[#D5DBE8] uppercase backdrop-blur-md">
                       Project {project.number}
                     </span>
 
-                    <span className="rounded-md bg-[#9B7BFF]/20 px-2.5 py-1 text-[11px] font-semibold text-[#D5DBE8] backdrop-blur-md border border-[#9B7BFF]/30">
+                    <span className="rounded-md border border-[#9B7BFF]/30 bg-[#9B7BFF]/20 px-2.5 py-1 text-[11px] font-semibold text-[#D5DBE8] backdrop-blur-md">
                       {project.category}
                     </span>
                   </div>
                 </div>
+
 
                 {/* Content Details */}
                 <div className="flex flex-1 flex-col p-6 sm:p-7">

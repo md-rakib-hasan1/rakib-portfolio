@@ -20,15 +20,158 @@ export interface Project {
   features: string[];
   liveUrl: string;
   githubUrl: string;
+  serverGithubUrl?: string;
   challenges: ProjectChallenge[];
   futureImprovements: string[];
   featured?: boolean;
 }
 
 export const projects: Project[] = [
+
+  {
+    slug: "pizzahub",
+    number: "01",
+    title: "PizzaHub",
+    category: "Full-Stack Pizza Ordering & Delivery Platform",
+    tagline: "Order Fresh Pizza, Manage Menus & Grow Your Pizza Business",
+    description:
+      "A full-stack pizza ordering and delivery platform with customer, vendor, and admin roles, menu management, order processing, and premium vendor subscriptions.",
+    longDescription:
+      "PizzaHub is a full-stack pizza ordering and delivery platform built with Next.js, TypeScript, Express.js, and MongoDB. Customers can explore menus and place orders, vendors can manage their pizza menus and subscriptions, and administrators can manage platform activities. The platform also includes secure authentication, image uploads, and a responsive user interface.",
+    problemStatement:
+      "Small pizza businesses need an accessible digital platform to showcase menus, manage products, and receive customer orders. PizzaHub brings customers and vendors together through a centralized platform with role-based access and subscription-based vendor features.",
+    image: "/assets/pizzahub.webp",
+    gallery: ["/assets/pizzahub.webp"],
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "React",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Better Auth",
+      "JWT",
+      "Stripe",
+      "Multer",
+      "IMGBB",
+      "Zod",
+    ],
+    features: [
+      "Role-Based Authentication: Separate customer, vendor, and admin experiences with secure authentication and authorization.",
+      "Pizza Ordering: Customers can browse pizza menus and place orders with Cash on Delivery support.",
+      "Vendor Dashboard: Vendors can manage their pizza menus, products, and business activities.",
+      "Subscription System: Stripe-powered vendor subscriptions with Free and Premium plans.",
+      "Image Upload: Product image handling using Multer and IMGBB integration.",
+      "Admin Management: Administrative controls for managing users and platform operations.",
+      "Responsive Interface: Modern, responsive UI built with Next.js, Tailwind CSS, and shadcn/ui.",
+    ],
+    liveUrl: "https://pizzahub-client-blue.vercel.app/",
+    githubUrl: "https://github.com/md-rakib-hasan1/pizzahub-client",
+    serverGithubUrl: "https://github.com/md-rakib-hasan1/pizzahub-server",
+    challenges: [
+      {
+        title: "Authentication and Role-Based Authorization",
+        description:
+          "Managing different user roles and protecting application resources across the frontend and backend.",
+        solution:
+          "Integrated Better Auth with JWT-based API authentication and role-aware access control for customer, vendor, and admin workflows.",
+        learned:
+          "Improved understanding of authentication flows, JWT verification, protected routes, and role-based authorization.",
+      },
+      {
+        title: "Subscription and Payment Integration",
+        description:
+          "Supporting paid vendor subscriptions while keeping regular customer orders separate from subscription payments.",
+        solution:
+          "Integrated Stripe for vendor subscription payments while maintaining Cash on Delivery for customer pizza orders.",
+        learned:
+          "Learned how to structure payment workflows and separate subscription billing from regular order processing.",
+      },
+    ],
+    futureImprovements: [
+      "Real-time order tracking with live status updates.",
+      "Customer reviews, ratings, and vendor feedback.",
+      "Advanced sales analytics and reporting for vendors.",
+      "Delivery partner management and location-based delivery tracking.",
+    ],
+    featured: true,
+  },
+
+
+  {
+    slug: "kindora",
+    number: "02",
+    title: "Kindora",
+    category: "Social Development & Community Events Platform",
+    tagline: "Discover Events, Connect Communities & Create Positive Impact",
+    description:
+      "A full-stack community platform where users can discover, create, join, and manage social development events.",
+    longDescription:
+      "Kindora is a community-driven social development events platform built to connect people through meaningful initiatives. Users can discover upcoming events, create community activities, join events, manage their participation, and explore opportunities to make a positive impact. The platform includes authentication, event management, search and filtering, and responsive design.",
+    problemStatement:
+      "People often struggle to discover local community initiatives and find opportunities to participate in social development activities. Organizers also need a convenient way to publish events and manage participants. Kindora brings these activities together in one accessible platform.",
+    image: "/assets/kindora.webp",
+    gallery: ["/assets/kindora.webp"],
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Better Auth",
+      "MongoDB",
+      "Express.js",
+      "JWT Authentication",
+    ],
+    features: [
+      "User Authentication: Email and password authentication with Google sign-in support.",
+      "Event Discovery: Browse upcoming community events and explore detailed event information.",
+      "Event Creation: Authenticated users can publish events with descriptions, locations, dates, categories, and images.",
+      "Join Events: Users can join upcoming events and view participant information.",
+      "Event Management: Event creators can update or delete their own events.",
+      "Joined Events: View and manage events that users have joined.",
+      "Search & Filtering: Find events using titles, descriptions, locations, and categories.",
+      "Theme Support: Light and dark mode with a responsive interface.",
+    ],
+    liveUrl: "https://kindora-client-seven.vercel.app/",
+    githubUrl: "https://github.com/md-rakib-hasan1/kindora-client",
+    serverGithubUrl: "https://github.com/md-rakib-hasan1/kindora-server",
+    challenges: [
+      {
+        title: "Event Management and User Permissions",
+        description:
+          "Managing event creation, participation, and ownership while ensuring users can manage their own events.",
+        solution:
+          "Implemented authenticated event workflows with ownership-aware update and delete operations.",
+        learned:
+          "Improved understanding of protected operations, user permissions, and full-stack CRUD architecture.",
+      },
+      {
+        title: "Connecting Frontend and Backend Authentication",
+        description:
+          "Maintaining authenticated communication between the Next.js client and Express.js API.",
+        solution:
+          "Integrated Better Auth and JWT-based authentication to support secure API communication.",
+        learned:
+          "Gained practical experience with authentication integration and frontend-backend communication.",
+      },
+    ],
+    futureImprovements: [
+      "Real-time event notifications and participation updates.",
+      "Event reviews, ratings, and community feedback.",
+      "Interactive maps for discovering nearby community events.",
+      "Advanced organizer analytics and event participation reports.",
+    ],
+    featured: false,
+  },
+
+
+
   {
     slug: "bazar-dor",
-    number: "01",
+    number: "03",
     title: "Bazar Dor",
     category: "Grocery Market Intelligence",
     tagline: "Bengali Daily Essential Grocery & Real-Time Price Platform",
@@ -38,8 +181,8 @@ export const projects: Project[] = [
       "Bazar Dor is an intuitive, bilingual market intelligence platform built specifically for consumers in Bangladesh. It tracks everyday commodities—from staple grains like Miniket and Nazir rice to fresh vegetables, fish, meat, dairy, and spices. The application empowers buyers with price transparency, dynamic percentage shifts, and categorized wet-market analytics.",
     problemStatement:
       "In wet markets (bazar) across Bangladesh, retail prices of daily essentials fluctuate rapidly due to seasonal shifts, transportation bottlenecks, and regional supply chain variations. Everyday buyers lack a reliable, centralized digital platform to check fair daily prices before visiting the market, often leading to overspending and arbitrary pricing.",
-    image: "/assets/bazar-dor.png",
-    gallery: ["/assets/bazar-dor.png"],
+    image: "/assets/bazar-dor.webp",
+    gallery: ["/assets/bazar-dor.webp"],
     technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Better Auth", "Lucide React"],
     features: [
       "Real-Time Price Ticker: Dynamic marquee banner highlighting today's market gainers and decliners with animated directional percentages.",
@@ -80,7 +223,7 @@ export const projects: Project[] = [
   },
   {
     slug: "fitlog",
-    number: "02",
+    number: "04",
     title: "FitLog",
     category: "Workout Library & Routine Planner",
     tagline: "Dark, High-Performance Workout Companion & Routine Builder",
@@ -90,8 +233,8 @@ export const projects: Project[] = [
       "FitLog is a dark-themed, gym-focused web application built to eliminate friction in workout planning. With a clean, athletic aesthetic and high-contrast typography, FitLog features 12+ foundational compound and isolation lifts spanning all major muscle groups, providing detailed timing, estimated calorie burn, and an interactive 'My Plan' builder.",
     problemStatement:
       "Gym-goers frequently experience lack of direction during training sessions, forgetting exercise variations, targeted muscle groups, or estimated set durations. Most workout apps are cluttered with aggressive paywalls, complicated social feeds, and excessive setup. FitLog solves this with an instant, distraction-free companion that lets users pick lifts, plan their session, and get to work.",
-    image: "/assets/fitlog.png",
-    gallery: ["/assets/fitlog.png"],
+    image: "/assets/fitlog.webp",
+    gallery: ["/assets/fitlog.webp"],
     technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Workout REST API", "Lucide React"],
     features: [
       "Targeted Exercise Library: Curated collection of 12+ foundational exercises spanning Chest, Back, Legs, Shoulders, Arms, and Core.",
@@ -132,7 +275,7 @@ export const projects: Project[] = [
   },
   {
     slug: "dev-stack-builder",
-    number: "03",
+    number: "05",
     title: "Dev Stack Builder",
     category: "Technology Stack Builder",
     tagline: "Interactive Developer Technology Stack Configurator & Visual Sandbox",
@@ -142,8 +285,8 @@ export const projects: Project[] = [
       "Dev Stack Builder is an interactive developer tool designed to streamline technology evaluation. Whether kickstarting a personal side project or planning an enterprise architecture, developers can browse modern frontend frameworks, backend runtimes, databases, styling engines, and cloud platforms, adding and removing tools into a consolidated stack preview.",
     problemStatement:
       "Choosing the right technology stack for a new project is often tedious and fraught with compatibility doubts. Developers spend hours cross-referencing documentation, libraries, and boilerplates to determine which tools harmonize. Dev Stack Builder simplifies this exploratory phase with an interactive sandbox.",
-    image: "/assets/dev-stack-builder.png",
-    gallery: ["/assets/dev-stack-builder.png"],
+    image: "/assets/dev-stack-builder.webp",
+    gallery: ["/assets/dev-stack-builder.webp"],
     technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "DaisyUI", "Lucide React"],
     features: [
       "Categorized Technology Catalog: Explore frameworks, libraries, databases, and DevOps tools with concise role descriptions.",

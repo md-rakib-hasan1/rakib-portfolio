@@ -169,8 +169,22 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                 className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-[rgba(163,169,186,0.2)] bg-white/[0.04] px-5 py-2.5 text-sm font-medium text-[#F4F5FA] transition-all hover:border-white/40 hover:bg-white/10"
               >
                 <FaGithub size={16} />
-                <span>GitHub Repository</span>
+                <span>
+                  {project.serverGithubUrl ? "Client Repository" : "GitHub Repository"}
+                </span>
               </a>
+
+              {project.serverGithubUrl && (
+                <a
+                  href={project.serverGithubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-[rgba(163,169,186,0.2)] bg-white/[0.04] px-5 py-2.5 text-sm font-medium text-[#F4F5FA] transition-all hover:border-white/40 hover:bg-white/10"
+                >
+                  <FaGithub size={16} />
+                  <span>Server Repository</span>
+                </a>
+              )}
             </div>
           </div>
 
@@ -183,7 +197,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                 fill
                 priority
                 sizes="(max-width: 1200px) 100vw, 1140px"
-                className="object-cover object-top"
+                className="object-contain object-center"
               />
               <div
                 aria-hidden="true"
